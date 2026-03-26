@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Infection Control – 𝑩𝒀:𝑴𝑶𝑺𝑻𝑨𝑭𝑨 𝑺𝑨𝑳𝑳𝑨𝑴</title>
+  <title>Infection Control –&𝑵𝑨𝑫𝑬𝑹 𝑴𝑶𝑯𝑨𝑴𝑬𝑫</title>
+  <title>Infection Control – &𝑴𝑰𝑹𝑵𝑨 𝑵𝑨𝑺𝑬𝑭</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700;900&family=Bebas+Neue&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#00c9b1;--teal-dark:#00968a;--navy:#0a1628;--navy2:#0d1f3c;--card:#111e35;--card2:#0f1d38;--accent:#00e5cc;--gold:#f0c040;--danger:#ff4d6d;--success:#29e06a;--text:#e8f0fe;--muted:#7a9bc0;}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Tajawal',sans-serif;background:var(--navy);color:var(--text);min-height:100vh;overflow-x:hidden;}
+body::before{content:'';position:fixed;inset:0;background-image:linear-gradient(rgba(0,201,177,0.04)1px,transparent 1px),linear-gradient(90deg,rgba(0,201,177,0.04)1px,transparent 1px);background-size:40px 40px;pointer-events:none;z-index:0;}
+/* HERO */
+.hero{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 20px;background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(0,201,177,0.15)0%,transparent 70%);}
+.hero-badge{display:inline-block;background:rgba(0,201,177,0.12);border:1px solid rgba(0,201,177,0.4);color:var(--teal);font-size:.75rem;letter-spacing:4px;padding:6px 18px;border-radius:50px;margin-bottom:24px;text-transform:uppercase;animation:fadeDown .8s ease both;}
+.hero h1{font-family:'Orbitron',sans-serif;font-size:clamp(2.2rem,7vw,5rem);font-weight:900;color:var(--accent);line-height:1.05;text-shadow:0 0 60px rgba(0,229,204,.5);animation:fadeDown .9s .1s ease both;}
+.hero h1 span{color:#fff;}
+.hero-sub{font-size:clamp(.95rem,2.5vw,1.25rem);color:var(--muted);margin-top:14px;max-width:620px;animation:fadeDown 1s .2s ease both;}
+.hero-by{margin-top:28px;font-family:'Bebas Neue',sans-serif;font-size:1.05rem;letter-spacing:6px;color:rgba(240,192,64,.85);animation:fadeDown 1s .35s ease both;}
+.hero-enter{margin-top:36px;background:linear-gradient(135deg,var(--teal),var(--teal-dark));color:var(--navy);border:none;padding:14px 40px;border-radius:50px;font-family:'Bebas Neue',sans-serif;font-size:1.1rem;letter-spacing:3px;cursor:pointer;transition:all .2s;animation:fadeUp 1s .5s ease both;}
+.hero-enter:hover{transform:translateY(-3px);box-shadow:0 14px 36px rgba(0,201,177,.4);}
+.scroll-hint{margin-top:32px;color:var(--muted);font-size:.78rem;letter-spacing:2px;animation:bounce 2s infinite;}
+/* TOP NAV */
+.top-nav{position:sticky;top:0;z-index:100;background:rgba(10,22,40,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(0,201,177,.18);display:flex;align-items:center;justify-content:space-between;padding:0 24px;height:58px;}
+.nav-logo{font-family:'Orbitron',sans-serif;font-size:.72rem;color:var(--accent);letter-spacing:3px;white-space:nowrap;}
+.nav-tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;}
+.nav-tabs::-webkit-scrollbar{display:none;}
+.nav-tab{padding:8px 16px;border-radius:30px;border:none;background:transparent;color:var(--muted);font-family:'Tajawal',sans-serif;font-size:.83rem;cursor:pointer;white-space:nowrap;transition:all .2s;}
+.nav-tab:hover{color:var(--text);}
+.nav-tab.active{background:rgba(0,201,177,.15);color:var(--teal);border:1px solid rgba(0,201,177,.3);}
+/* PAGES */
+.page{display:none;position:relative;z-index:1;max-width:980px;margin:0 auto;padding:60px 20px 80px;}
+.page.active{display:block;animation:fadeUp .4s ease;}
+/* HEADERS */
+.section-label{font-family:'Orbitron',sans-serif;font-size:.68rem;letter-spacing:5px;color:var(--teal);text-transform:uppercase;margin-bottom:10px;opacity:.8;}
+.section-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(2rem,5vw,3rem);letter-spacing:3px;color:#fff;margin-bottom:8px;}
+.section-title span{color:var(--accent);}
+.section-desc{color:var(--muted);font-size:.95rem;margin-bottom:36px;max-width:600px;}
+/* TIPS */
+.tips-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:18px;}
+.tip-card{background:var(--card);border:1px solid rgba(0,201,177,.15);border-radius:16px;padding:22px;transition:all .3s;position:relative;overflow:hidden;}
+.tip-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--teal),transparent);}
+.tip-card:hover{transform:translateY(-4px);border-color:rgba(0,201,177,.4);box-shadow:0 16px 40px rgba(0,201,177,.1);}
+.tip-icon{font-size:1.8rem;margin-bottom:10px;}
+.tip-card h3{font-size:.95rem;font-weight:700;color:var(--accent);margin-bottom:7px;}
+.tip-card p{font-size:.85rem;color:var(--muted);line-height:1.7;}
+.tip-card .keyword{display:inline-block;background:rgba(0,201,177,.12);border:1px solid rgba(0,201,177,.3);color:var(--teal);font-size:.7rem;padding:3px 10px;border-radius:20px;margin-top:10px;font-weight:700;}
+/* KEYWORDS */
+.kw-table{width:100%;border-collapse:collapse;margin-top:16px;}
+.kw-table th{background:rgba(0,201,177,.14);color:var(--accent);font-size:.75rem;letter-spacing:2px;text-transform:uppercase;padding:13px 16px;text-align:right;border-bottom:1px solid rgba(0,201,177,.2);}
+.kw-table td{padding:13px 16px;border-bottom:1px solid rgba(255,255,255,.05);font-size:.86rem;}
+.kw-table tr:hover td{background:rgba(0,201,177,.04);}
+.kw-word{color:var(--gold);font-weight:700;font-family:monospace;}
+.kw-ans{color:var(--success);font-weight:700;}
+/* RIDDLES */
+.riddle-list{display:flex;flex-direction:column;gap:18px;}
+.riddle-card{background:var(--card2);border:1px solid rgba(240,192,64,.2);border-radius:16px;padding:24px 26px;transition:all .3s;position:relative;}
+.riddle-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold),transparent);}
+.riddle-card:hover{border-color:rgba(240,192,64,.45);}
+.riddle-num{font-family:'Orbitron',sans-serif;font-size:.62rem;color:var(--gold);letter-spacing:3px;margin-bottom:10px;opacity:.7;}
+.riddle-q{font-size:1rem;color:#fff;line-height:1.7;font-weight:700;margin-bottom:5px;}
+.riddle-q-en{font-size:.84rem;color:var(--muted);line-height:1.6;margin-bottom:14px;font-style:italic;}
+.riddle-toggle{display:inline-flex;align-items:center;gap:8px;background:rgba(240,192,64,.1);color:var(--gold);padding:8px 18px;border-radius:30px;font-size:.82rem;cursor:pointer;border:1px solid rgba(240,192,64,.3);transition:all .2s;}
+.riddle-toggle:hover{background:rgba(240,192,64,.2);}
+.riddle-answer{display:none;margin-top:14px;background:rgba(41,224,106,.08);border:1px solid rgba(41,224,106,.25);border-radius:10px;padding:14px 18px;}
+.riddle-answer.show{display:block;animation:fadeUp .3s ease;}
+.ans-ar{color:var(--success);font-weight:700;font-size:1rem;}
+.ans-en{color:var(--teal);font-size:.84rem;margin-top:4px;font-style:italic;}
+/* SUMMARY */
+.summary-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:15px;}
+.summary-card{background:var(--card);border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:20px;transition:all .3s;}
+.summary-card:hover{border-color:rgba(0,201,177,.3);transform:translateY(-2px);}
+.summary-card h4{font-size:.8rem;letter-spacing:2px;text-transform:uppercase;color:var(--teal);margin-bottom:9px;}
+.summary-card p{font-size:.88rem;color:var(--text);line-height:1.7;}
+.summary-card strong{color:var(--gold);}
+/* QUIZ */
+.quiz-top-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:24px;}
+.quiz-stats{display:flex;gap:10px;flex-wrap:wrap;}
+.stat-pill{background:rgba(0,201,177,.1);border:1px solid rgba(0,201,177,.25);padding:7px 16px;border-radius:30px;font-size:.78rem;color:var(--teal);font-family:'Orbitron',sans-serif;}
+.stat-pill.gold{background:rgba(240,192,64,.1);border-color:rgba(240,192,64,.3);color:var(--gold);}
+.quiz-filter-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px;}
+.qf-tab{padding:8px 20px;border-radius:30px;border:1px solid rgba(255,255,255,.12);background:transparent;color:var(--muted);font-family:'Tajawal',sans-serif;font-size:.82rem;cursor:pointer;transition:all .2s;}
+.qf-tab.active{background:rgba(0,201,177,.15);border-color:var(--teal);color:var(--teal);}
+.quiz-progress-sticky{position:sticky;top:58px;z-index:50;background:rgba(10,22,40,.95);backdrop-filter:blur(10px);padding:12px 0 10px;margin-bottom:24px;border-bottom:1px solid rgba(255,255,255,.06);}
+.prog-bar-outer{height:5px;background:rgba(255,255,255,.08);border-radius:10px;overflow:hidden;}
+.prog-bar-inner{height:100%;background:linear-gradient(90deg,var(--teal),var(--accent));border-radius:10px;transition:width .4s ease;}
+.prog-labels{display:flex;justify-content:space-between;font-size:.72rem;color:var(--muted);margin-top:5px;}
+/* Q CARDS */
+.questions-scroll{display:flex;flex-direction:column;gap:20px;}
+.q-card{background:var(--card);border:1px solid rgba(255,255,255,.07);border-radius:18px;padding:26px 28px;transition:border-color .3s;}
+.q-card.answered-correct{border-color:rgba(41,224,106,.35);}
+.q-card.answered-wrong{border-color:rgba(255,77,109,.35);}
+.q-card-header{display:flex;align-items:center;gap:12px;margin-bottom:16px;}
+.q-badge{font-family:'Orbitron',sans-serif;font-size:.6rem;letter-spacing:2px;padding:4px 12px;border-radius:20px;text-transform:uppercase;flex-shrink:0;}
+.q-badge.tf{background:rgba(255,77,109,.12);color:var(--danger);border:1px solid rgba(255,77,109,.3);}
+.q-badge.mcq{background:rgba(0,201,177,.12);color:var(--teal);border:1px solid rgba(0,201,177,.3);}
+.q-num-label{font-family:'Orbitron',sans-serif;font-size:.62rem;color:var(--muted);letter-spacing:2px;margin-right:auto;}
+.q-status-icon{font-size:1.1rem;min-width:24px;text-align:center;}
+.q-text{font-size:clamp(.95rem,2.2vw,1.1rem);font-weight:700;color:#fff;line-height:1.7;margin-bottom:18px;}
+.tf-row{display:flex;gap:12px;}
+.tf-btn{flex:1;padding:14px;border-radius:12px;border:2px solid rgba(255,255,255,.1);background:rgba(255,255,255,.04);font-family:'Bebas Neue',sans-serif;font-size:1.15rem;letter-spacing:3px;cursor:pointer;color:var(--text);transition:all .2s;}
+.tf-btn:hover:not(:disabled){transform:translateY(-2px);}
+.tf-btn.true-btn:hover:not(:disabled){background:rgba(41,224,106,.12);border-color:var(--success);color:var(--success);}
+.tf-btn.false-btn:hover:not(:disabled){background:rgba(255,77,109,.1);border-color:var(--danger);color:var(--danger);}
+.tf-btn.correct{background:rgba(41,224,106,.12);border-color:var(--success);color:var(--success);}
+.tf-btn.wrong{background:rgba(255,77,109,.1);border-color:var(--danger);color:var(--danger);}
+.tf-btn:disabled{cursor:default;}
+.opts-list{display:flex;flex-direction:column;gap:10px;}
+.opt-btn{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:11px;padding:13px 16px;cursor:pointer;display:flex;align-items:center;gap:12px;text-align:right;color:var(--text);font-family:'Tajawal',sans-serif;font-size:.9rem;width:100%;transition:all .2s;}
+.opt-btn:hover:not(:disabled){background:rgba(0,201,177,.07);border-color:rgba(0,201,177,.35);transform:translateX(-3px);}
+.opt-letter{min-width:30px;height:30px;background:rgba(255,255,255,.07);border-radius:7px;display:flex;align-items:center;justify-content:center;font-family:'Orbitron',sans-serif;font-size:.65rem;font-weight:700;color:var(--muted);flex-shrink:0;transition:all .2s;}
+.opt-btn.correct{background:rgba(41,224,106,.1);border-color:var(--success);color:var(--success);}
+.opt-btn.correct .opt-letter{background:var(--success);color:#000;}
+.opt-btn.wrong{background:rgba(255,77,109,.08);border-color:var(--danger);color:var(--danger);}
+.opt-btn.wrong .opt-letter{background:var(--danger);color:#fff;}
+.opt-btn:disabled{cursor:default;}
+.q-feedback{display:none;margin-top:14px;padding:14px 18px;border-radius:11px;font-size:.86rem;line-height:1.7;}
+.q-feedback.show{display:block;animation:fadeUp .3s ease;}
+.q-feedback.ok{background:rgba(41,224,106,.08);border:1px solid rgba(41,224,106,.25);}
+.q-feedback.ok .fb-t{color:var(--success);font-weight:900;}
+.q-feedback.bad{background:rgba(255,77,109,.07);border:1px solid rgba(255,77,109,.25);}
+.q-feedback.bad .fb-t{color:var(--danger);font-weight:900;}
+.fb-exp{color:var(--muted);font-size:.82rem;margin-top:5px;}
+/* RESULTS */
+.results-banner{display:none;background:linear-gradient(135deg,rgba(0,201,177,.12),rgba(0,201,177,.04));border:1px solid rgba(0,201,177,.3);border-radius:20px;padding:40px;text-align:center;margin-top:32px;}
+.results-banner.show{display:block;animation:fadeUp .5s ease;}
+.res-score{font-family:'Orbitron',sans-serif;font-size:clamp(2.5rem,8vw,5rem);font-weight:900;background:linear-gradient(135deg,var(--accent),var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.res-grade{font-family:'Bebas Neue',sans-serif;font-size:1.8rem;letter-spacing:4px;display:inline-block;padding:10px 28px;border-radius:50px;margin:16px 0;}
+.grade-a{background:rgba(41,224,106,.12);color:var(--success);border:2px solid var(--success);}
+.grade-b{background:rgba(0,201,177,.12);color:var(--teal);border:2px solid var(--teal);}
+.grade-c{background:rgba(240,192,64,.12);color:var(--gold);border:2px solid var(--gold);}
+.grade-d{background:rgba(255,77,109,.1);color:var(--danger);border:2px solid var(--danger);}
+.restart-btn{margin-top:20px;background:transparent;border:2px solid var(--teal);color:var(--teal);padding:12px 36px;border-radius:50px;font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:3px;cursor:pointer;transition:all .2s;}
+.restart-btn:hover{background:var(--teal);color:var(--navy);}
+/* FLOAT COUNTER */
+.float-counter{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:rgba(10,22,40,.93);backdrop-filter:blur(12px);border:1px solid rgba(0,201,177,.3);border-radius:50px;padding:10px 26px;display:none;align-items:center;gap:14px;z-index:200;font-family:'Orbitron',sans-serif;font-size:.7rem;color:var(--teal);}
+.float-counter.show{display:flex;}
+.fc-score{color:var(--gold);}
+.fc-pct{color:var(--accent);}
+/* FOOTER */
+footer{position:relative;z-index:1;text-align:center;padding:36px 20px;color:var(--muted);font-size:.8rem;border-top:1px solid rgba(255,255,255,.06);}
+footer span{color:var(--gold);font-family:'Bebas Neue',sans-serif;letter-spacing:3px;font-size:1rem;}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+@media(max-width:600px){.tf-row{flex-direction:column;}.top-nav{padding:0 12px;}.nav-logo{display:none;}.page{padding:40px 14px 60px;}.q-card{padding:18px 16px;}}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-badge">🏥 Medical Education Platform</div>
+  <h1><span>Infection</span><br>Control</h1>
+  <p class="hero-sub">نصايح · تريكات · ألغاز · شرح كامل · كويز تفاعلي — كل حاجة في مكان واحد</p>
+  <div class="hero-by">𝑩𝒀 𝑴𝑶𝑺𝑻𝑨𝑭𝑨 𝑺𝑨𝑳𝑳𝑨𝑴</div>
+  <button class="hero-enter" onclick="goToPage('tips')">ابدأ التعلم ↓</button>
+  <div class="scroll-hint">↓ scroll ↓</div>
+</div>
+
+<nav class="top-nav">
+  <div class="nav-logo">IC · SALLAM</div>
+  <div class="nav-tabs">
+    <button class="nav-tab active" onclick="goToPage('tips')">💡 تريكات</button>
+    <button class="nav-tab" onclick="goToPage('keywords')">🔑 كلمات مفتاحية</button>
+    <button class="nav-tab" onclick="goToPage('riddles')">🧩 ألغاز</button>
+    <button class="nav-tab" onclick="goToPage('summary')">📑 ملخص</button>
+    <button class="nav-tab" onclick="goToPage('quiz')">🧠 كويز</button>
+  </div>
+</nav>
+
+<!-- TIPS -->
+<div class="page active" id="page-tips">
+  <div class="section-label">Exam Tricks</div>
+  <div class="section-title">تريكات <span>الامتحان</span></div>
+  <p class="section-desc">النقاط الدقيقة اللي بتفرق بين الصح والغلط في الامتحان</p>
+  <div class="tips-grid">
+    <div class="tip-card"><div class="tip-icon">🧼</div><h3>استثناء العرق – Sweat Exception</h3><p>Standard precautions بتطبق على كل سوائل الجسم <strong>ما عدا العرق (Sweat)</strong>. لو شفت Sweat في الإجابات، متختارهوش مع السوائل الخطرة.</p><span class="keyword">Except Sweat</span></div>
+    <div class="tip-card"><div class="tip-icon">🦠</div><h3>الكحول والأبواغ – Alcohol vs Spores</h3><p>الـ Alcohol-based hand rub <strong>مش بيقتل الأبواغ (Spores)</strong>. لو السؤال قال "kills all microorganisms" الإجابة False.</p><span class="keyword">No Spores</span></div>
+    <div class="tip-card"><div class="tip-icon">⛓️</div><h3>حلقة واحدة بس – One Link Rule</h3><p>السلسلة فيها <strong>6 حلقات</strong>. لكسر انتشار العدوى يكفي تكسر <strong>حلقة واحدة بس</strong>. الأولى دايماً Infectious Agent.</p><span class="keyword">6 Links / 1 Break</span></div>
+    <div class="tip-card"><div class="tip-icon">🧤</div><h3>الجوانتي ≠ غسيل إيد</h3><p>لبس الجوانتي <strong>مش بديل</strong> لغسيل الإيد. لازم تغسل قبل اللبس وبعد القلع وبين كل مريض.</p><span class="keyword">Gloves ≠ Hygiene</span></div>
+    <div class="tip-card"><div class="tip-icon">⏱️</div><h3>وقت غسيل الإيد</h3><p>مدة غسيل الإيد الصح هي <strong>20 – 30 ثانية</strong>. مش 5، مش 10، مش دقيقة.</p><span class="keyword">20–30 Seconds</span></div>
+    <div class="tip-card"><div class="tip-icon">💉</div><h3>ممنوع Recapping!</h3><p>إعادة تغطية الإبرة بعد الاستخدام <strong>ممنوعة تماماً</strong>. الإبرة مباشرةً في الـ Sharps Container.</p><span class="keyword">Never Recap</span></div>
+    <div class="tip-card"><div class="tip-icon">😷</div><h3>الكوع مش الإيد – Elbow Rule</h3><p>لو مفيش منديل، عطس أو اكح في <strong>الكوع (Elbow)</strong>، مش الإيد عشان متنقلش العدوى.</p><span class="keyword">Use Elbow</span></div>
+    <div class="tip-card"><div class="tip-icon">👁️</div><h3>Sterile Field لازم قدامك</h3><p>المكان المعقم لازم يفضل دايماً في مجال رؤيتك <strong>(Within your view)</strong>.</p><span class="keyword">Always Visible</span></div>
+    <div class="tip-card"><div class="tip-icon">🔬</div><h3>Sterile vs Aseptic vs Clean</h3><p><strong>Sterile</strong> = خلو تام. <strong>Aseptic</strong> = حفاظ على البيئة أثناء الإجراء. <strong>Clean</strong> = تقليل الميكروبات فقط.</p><span class="keyword">3 Levels</span></div>
+    <div class="tip-card"><div class="tip-icon">🏥</div><h3>Standard Precautions = للكل</h3><p>بتطبق على <strong>كل المرضى</strong> ومن <strong>كل العاملين</strong> مش بس الدكاترة والتمريض.</p><span class="keyword">All Patients / All Staff</span></div>
+    <div class="tip-card"><div class="tip-icon">🗑️</div><h3>Sharps Container</h3><p>الإبر بعد الاستخدام مباشرةً في <strong>Sharps Container</strong>. مش كيس بلاستيك، مش الأرض، مش الجيب.</p><span class="keyword">Sharps Container</span></div>
+    <div class="tip-card"><div class="tip-icon">🛡️</div><h3>PPE Selection</h3><p>اختيار الـ PPE بيعتمد على <strong>نوع خطر التعرض (Type of exposure risk)</strong>.</p><span class="keyword">Risk-Based</span></div>
+  </div>
+</div>
+
+<!-- KEYWORDS -->
+<div class="page" id="page-keywords">
+  <div class="section-label">Quick Reference</div>
+  <div class="section-title">الكلمات <span>المفتاحية</span></div>
+  <p class="section-desc">لما تشوف الكلمة دي في السؤال، اختار الإجابة دي فوراً 🎯</p>
+  <table class="kw-table">
+    <thead><tr><th>لو شفت كلمة 👀</th><th>اختار فوراً ✅</th><th>السبب</th></tr></thead>
+    <tbody>
+      <tr><td class="kw-word">Complete absence of microorganisms</td><td class="kw-ans">Sterile technique</td><td>تعريف التعقيم الكامل</td></tr>
+      <tr><td class="kw-word">Reduce microorganisms / Daily care</td><td class="kw-ans">Clean technique</td><td>Clean = تقليل مش إزالة</td></tr>
+      <tr><td class="kw-word">All patients / Any patient</td><td class="kw-ans">Standard precautions</td><td>بتطبق على الكل</td></tr>
+      <tr><td class="kw-word">Alcohol-based + All / Spores</td><td class="kw-ans">FALSE ❌</td><td>الكحول مش بيقتل الأبواغ</td></tr>
+      <tr><td class="kw-word">How many links / Chain</td><td class="kw-ans">6 links</td><td>السلسلة = 6 حلقات</td></tr>
+      <tr><td class="kw-word">First link / Starts with</td><td class="kw-ans">Infectious agent</td><td>أول حلقة في السلسلة</td></tr>
+      <tr><td class="kw-word">Hand hygiene duration / How long</td><td class="kw-ans">20–30 seconds</td><td>المدة الصح لغسيل الإيد</td></tr>
+      <tr><td class="kw-word">Needles / Sharps after use</td><td class="kw-ans">Sharps container / Never recap</td><td>تجنب الإصابة</td></tr>
+      <tr><td class="kw-word">No tissue / Cough without tissue</td><td class="kw-ans">Use elbow (not hand)</td><td>الكوع أأمن من الإيد</td></tr>
+      <tr><td class="kw-word">Sweat / Perspiration</td><td class="kw-ans">Not included in precautions</td><td>الاستثناء الوحيد</td></tr>
+      <tr><td class="kw-word">PPE selection depends on</td><td class="kw-ans">Type of exposure risk</td><td>الريسك هو اللي يحدد</td></tr>
+      <tr><td class="kw-word">Sterile field must be</td><td class="kw-ans">Within your view (visible)</td><td>قاعدة الرؤية</td></tr>
+      <tr><td class="kw-word">Recapping / Bending needles</td><td class="kw-ans">FALSE / Forbidden ❌</td><td>أسباب الإصابة الشائعة</td></tr>
+      <tr><td class="kw-word">Susceptible host always sick?</td><td class="kw-ans">FALSE ❌</td><td>ممكن يكون سليم ضعيف المناعة</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- RIDDLES -->
+<div class="page" id="page-riddles">
+  <div class="section-label">Brain Twisters – عربي وإنجليزي</div>
+  <div class="section-title">ألغاز <span>العدوى</span></div>
+  <p class="section-desc">فكر مع نفسك واضغط لتكشف الإجابة 🧩 — كل لغز بعربي وإنجليزي</p>
+  <div class="riddle-list">
+    <div class="riddle-card">
+      <div class="riddle-num">RIDDLE 01</div>
+      <div class="riddle-q">أنا بشتغل في العمليات الجراحية، ولازم أكون خالي تماماً من أي ميكروب حي، حتى الأبواغ ما عدايش مني.. أنا مين؟</div>
+      <div class="riddle-q-en">I work in surgical operations. I must be completely free from every living microorganism — even spores can't survive me. What am I?</div>
+      <button class="riddle-toggle" onclick="toggleRiddle(this)">🔍 Reveal Answer</button>
+      <div class="riddle-answer"><div class="ans-ar">🏆 التعقيم الكامل — Sterile Technique</div><div class="ans-en">Complete absence of ALL microorganisms including spores.</div></div>
+    </div>
+    <div class="riddle-card">
+      <div class="riddle-num">RIDDLE 02</div>
+      <div class="riddle-q">أنا حاوية خاصة، باخد الإبر والزجاج المكسور، ولما باتملي باتقفل للأبد.. أنا مين؟</div>
+      <div class="riddle-q-en">I am a special container. I collect needles and broken glass. Once I'm full, I am sealed forever and never reopened. What am I?</div>
+      <button class="riddle-toggle" onclick="toggleRiddle(this)">🔍 Reveal Answer</button>
+      <div class="riddle-answer"><div class="ans-ar">🏆 حاوية الأدوات الحادة — Sharps Container</div><div class="ans-en">Used for safe disposal of needles and all sharp instruments immediately after use.</div></div>
+    </div>
+    <div class="riddle-card">
+      <div class="riddle-num">RIDDLE 03</div>
+      <div class="riddle-q">أنا أول حلقة في سلسلة العدوى، ومن غيري مفيش مرض ينتشر. وكسر حلقة واحدة في السلسلة كافي يوقفني.. أنا مين؟</div>
+      <div class="riddle-q-en">I am the first of 6 links in the chain of infection. Without me, no disease can spread. Breaking just one link anywhere in the chain can stop me. What am I?</div>
+      <button class="riddle-toggle" onclick="toggleRiddle(this)">🔍 Reveal Answer</button>
+      <div class="riddle-answer"><div class="ans-ar">🏆 العامل المعدي — Infectious Agent</div><div class="ans-en">The first link: bacteria, viruses, fungi, or parasites that cause disease.</div></div>
+    </div>
+    <div class="riddle-card">
+      <div class="riddle-num">RIDDLE 04</div>
+      <div class="riddle-q">بحمي مناخيرك وبقك من الرذاذ، بستعملني مرة واحدة، ولو مش موجود اعطس في الكوع مش الإيد.. أنا مين؟</div>
+      <div class="riddle-q-en">I protect your nose and mouth from respiratory droplets. I am single-use. If I'm unavailable, sneeze into your elbow — not your hand. What am I?</div>
+      <button class="riddle-toggle" onclick="toggleRiddle(this)">🔍 Reveal Answer</button>
+      <div class="riddle-answer"><div class="ans-ar">🏆 الكمامة / المنديل — Mask / Tissue</div><div class="ans-en">Core parts of respiratory hygiene and standard precautions.</div></div>
+    </div>
+    <div class="riddle-card">
+      <div class="riddle-num">RIDDLE 05</div>
+      <div class="riddle-q">بطهرك من الميكروبات في 20-30 ثانية، لكن لو في أبواغ (Spores) محتاج تغسل بالماء والصابون بدلي.. أنا مين؟</div>
+      <div class="riddle-q-en">I clean your hands in 20–30 seconds. But when spores are present, soap and water must replace me — because I cannot kill spores. What am I?</div>
+      <button class="riddle-toggle" onclick="toggleRiddle(this)">🔍 Reveal Answer</button>
+      <div class="riddle-answer"><div class="ans-ar">🏆 المعقم الكحولي — Alcohol-based Hand Rub</div><div class="ans-en">Effective against most pathogens but NOT against bacterial spores (e.g. C. difficile).</div></div>
+    </div>
+    <div class="riddle-card">
+      <div class="riddle-num">RIDDLE 06</div>
+      <div class="riddle-q">أنا سائل من جسمك، لكن الاحتياطات القياسية مش بتشملني. أنا الاستثناء الوحيد بين كل سوائل الجسم.. أنا مين؟</div>
+      <div class="riddle-q-en">I am a fluid produced by your body, but standard precautions do NOT apply to me. I am the one and only exception among all body fluids. What am I?</div>
+      <button class="riddle-toggle" onclick="toggleRiddle(this)">🔍 Reveal Answer</button>
+      <div class="riddle-answer"><div class="ans-ar">🏆 العرق — Sweat</div><div class="ans-en">The only body fluid excluded from standard precautions. All others require protective measures.</div></div>
+    </div>
+    <div class="riddle-card">
+      <div class="riddle-num">RIDDLE 07</div>
+      <div class="riddle-q">أنا حاجة بتعملها لمدة 20-30 ثانية، الخواتم بتقلل فعاليتي، والجوانتي مش بيعوضني. أنا أهم خطوة في مكافحة العدوى.. أنا مين؟</div>
+      <div class="riddle-q-en">I take 20–30 seconds. Rings reduce my effectiveness, and gloves can never replace me. I am the single most important step in preventing infection. What am I?</div>
+      <button class="riddle-toggle" onclick="toggleRiddle(this)">🔍 Reveal Answer</button>
+      <div class="riddle-answer"><div class="ans-ar">🏆 نظافة اليدين — Hand Hygiene</div><div class="ans-en">The #1 method to prevent the transmission of infection in all healthcare settings.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- SUMMARY -->
+<div class="page" id="page-summary">
+  <div class="section-label">Golden Rules</div>
+  <div class="section-title">القواعد <span>الذهبية</span></div>
+  <p class="section-desc">الملخص المركّز — راجعه قبل الامتحان بـ 5 دقايق ⚡</p>
+  <div class="summary-grid">
+    <div class="summary-card"><h4>قاعدة الـ "كل"</h4><p>الاحتياطات القياسية على <strong>كل المرضى</strong> وكل سوائل الجسم ما عدا <strong>العرق فقط</strong>.</p></div>
+    <div class="summary-card"><h4>قاعدة الحلقة الواحدة</h4><p>السلسلة فيها <strong>6 حلقات</strong>. كسر <strong>حلقة واحدة</strong> بس كافي يوقف العدوى.</p></div>
+    <div class="summary-card"><h4>قاعدة الرؤية</h4><p>الـ <strong>Sterile field</strong> لازم دايماً في مجال رؤيتك عشان ما يتلوطش.</p></div>
+    <div class="summary-card"><h4>قاعدة الجوانتي</h4><p>الجوانتي <strong>مش بديل</strong> لغسيل الإيد. لازم قبل اللبس وبعد القلع وبين كل مريض.</p></div>
+    <div class="summary-card"><h4>قاعدة الـ PPE</h4><p>اختيار الـ PPE بيعتمد على <strong>نوع خطر التعرض</strong>.</p></div>
+    <div class="summary-card"><h4>الكحول والأبواغ</h4><p>الكحول فعّال ضد معظم الميكروبات لكن <strong>مش ضد الأبواغ (Spores)</strong>.</p></div>
+    <div class="summary-card"><h4>ترتيب التقنيات</h4><p><strong>Clean</strong> ← <strong>Aseptic</strong> ← <strong>Sterile</strong>. كل مرحلة أعلى من اللي قبلها.</p></div>
+    <div class="summary-card"><h4>الـ Reservoir</h4><p>مثال الـ Reservoir: <strong>جسم الإنسان</strong>. الهواء وحده مش Reservoir.</p></div>
+    <div class="summary-card"><h4>الحقن الآمن</h4><p>إبرة جديدة لكل حقنة. <strong>لا Recapping، لا Bending</strong>، مباشرةً في Sharps Container.</p></div>
+    <div class="summary-card"><h4>آداب السعال</h4><p>منديل ← قمامة ← غسيل إيد. لو مفيش منديل: <strong>الكوع</strong> مش الإيد.</p></div>
+  </div>
+  <div style="margin-top:52px;">
+    <div class="section-label">The 6 Links</div>
+    <div class="section-title">سلسلة <span>العدوى</span></div>
+    <p class="section-desc">الـ 6 حلقات بالترتيب مع طريقة كسر كل حلقة</p>
+    <div class="tips-grid">
+      <div class="tip-card" style="--c:var(--danger)"><div class="tip-icon">🦠</div><h3>1. Infectious Agent</h3><p>البكتيريا، الفيروس، الفطر. <strong>كسره:</strong> المضادات الحيوية والتعقيم.</p></div>
+      <div class="tip-card"><div class="tip-icon">🏠</div><h3>2. Reservoir</h3><p>مكان تعيش فيه الميكروبات. <strong>كسره:</strong> علاج المصدر وتنظيف البيئة.</p></div>
+      <div class="tip-card"><div class="tip-icon">🚪</div><h3>3. Portal of Exit</h3><p>بوابة خروج الميكروب. <strong>كسره:</strong> تغطية الجروح، كمامة.</p></div>
+      <div class="tip-card"><div class="tip-icon">🔄</div><h3>4. Mode of Transmission</h3><p>طريقة الانتقال. <strong>كسره:</strong> PPE، غسيل إيد، عزل.</p></div>
+      <div class="tip-card"><div class="tip-icon">🔑</div><h3>5. Portal of Entry</h3><p>بوابة دخول الجسم. <strong>كسره:</strong> إجراءات معقمة.</p></div>
+      <div class="tip-card"><div class="tip-icon">🧑‍⚕️</div><h3>6. Susceptible Host</h3><p>الشخص المعرض للعدوى. <strong>كسره:</strong> تطعيم، تقوية المناعة.</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- QUIZ -->
+<div class="page" id="page-quiz">
+  <div class="quiz-top-bar">
+    <div>
+      <div class="section-label">Interactive Test</div>
+      <div class="section-title" style="margin-bottom:0">كويز <span>تفاعلي</span></div>
+    </div>
+    <div class="quiz-stats">
+      <div class="stat-pill" id="sq-total">119 سؤال</div>
+      <div class="stat-pill gold" id="sq-score">✨ 0 / 0</div>
+      <div class="stat-pill" id="sq-pct">دقة: 0%</div>
+    </div>
+  </div>
+  <div class="quiz-filter-bar">
+    <button class="qf-tab active" onclick="setQFilter('all',this)">الكل (119)</button>
+    <button class="qf-tab" onclick="setQFilter('tf',this)">True / False (60)</button>
+    <button class="qf-tab" onclick="setQFilter('mcq',this)">MCQ (59)</button>
+  </div>
+  <div class="quiz-progress-sticky">
+    <div class="prog-bar-outer"><div class="prog-bar-inner" id="qprog-bar" style="width:0%"></div></div>
+    <div class="prog-labels"><span id="qprog-pct">0% مكتمل</span><span id="qprog-left">0 / 0 تم الإجابة</span></div>
+  </div>
+  <div class="questions-scroll" id="questions-container"></div>
+  <div class="results-banner" id="results-banner">
+    <div style="font-size:3rem;margin-bottom:12px;">🏆</div>
+    <div class="res-score" id="res-score-val">0/0</div>
+    <div style="color:var(--muted);font-size:.9rem;margin-top:6px;">إجاباتك الصح</div>
+    <div class="res-grade" id="res-grade-val">—</div>
+    <div style="color:var(--muted);font-size:.88rem;margin-top:8px;" id="res-msg"></div>
+    <button class="restart-btn" onclick="restartQuiz()">🔄 ابدأ من الأول</button>
+  </div>
+</div>
+
+<div class="float-counter" id="float-counter">
+  <span>✅ <span class="fc-score" id="fc-score">0/0</span></span>
+  <span style="color:var(--muted)">|</span>
+  <span class="fc-pct" id="fc-pct">0%</span>
+  <span style="color:var(--muted)">|</span>
+  <span id="fc-left" style="color:var(--muted)">0 متبقي</span>
+</div>
+
+<footer>
+  <p style="margin-bottom:8px;">Infection Control Educational Platform</p>
+  <span>𝑩𝒀 𝑴𝑶𝑺𝑻𝑨𝑭𝑨 𝑺𝑨𝑳𝑳𝑨𝑴</span>
+</footer>
+
+<script>
+const PAGES=['tips','keywords','riddles','summary','quiz'];
+function goToPage(name){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.nav-tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('page-'+name).classList.add('active');
+  const idx=PAGES.indexOf(name);
+  document.querySelectorAll('.nav-tab')[idx].classList.add('active');
+  window.scrollTo({top:document.querySelector('.top-nav').offsetTop-2,behavior:'smooth'});
+  if(name==='quiz') document.getElementById('float-counter').classList.add('show');
+  else document.getElementById('float-counter').classList.remove('show');
+}
+function toggleRiddle(btn){
+  const a=btn.nextElementSibling;
+  a.classList.toggle('show');
+  btn.textContent=a.classList.contains('show')?'🔒 Hide Answer':'🔍 Reveal Answer';
+}
+
+const ALL_Q=[
+  {type:'tf',q:"Infection control focuses on reducing the risk of healthcare-associated infections.",ans:true,exp:"صح – هدف مكافحة العدوى هو تقليل خطر العدوى المكتسبة في المنشآت الصحية."},
+  {type:'tf',q:"Infection control is only important after a patient becomes infected.",ans:false,exp:"غلط – مكافحة العدوى بتشتغل على الوقاية قبل الإصابة، مش بعدها."},
+  {type:'tf',q:"The main goal of infection control is to break the cycle of infection.",ans:true,exp:"صح – كسر سلسلة العدوى هو الهدف الأساسي."},
+  {type:'tf',q:"Infection control measures are not needed in outpatient clinics.",ans:false,exp:"غلط – مكافحة العدوى ضرورية في كل مرافق الصحة."},
+  {type:'tf',q:"Infection control policies help improve patient safety.",ans:true,exp:"صح – السياسات دي بترفع مستوى أمان المريض."},
+  {type:'tf',q:"Removing one link in the chain of infection can stop disease transmission.",ans:true,exp:"صح – كسر أي حلقة واحدة من السلسلة الستة كافي يوقف انتشار العدوى."},
+  {type:'tf',q:"A susceptible host is always a sick person.",ans:false,exp:"غلط – المضيف المعرض للخطر ممكن يكون شخص سليم لكن مناعته ضعيفة."},
+  {type:'tf',q:"Microorganisms must have a reservoir to survive and multiply.",ans:true,exp:"صح – الميكروبات محتاجة Reservoir عشان تعيش وتتكاثر."},
+  {type:'tf',q:"The mode of transmission includes direct and indirect contact.",ans:true,exp:"صح – وسيلة الانتقال بتشمل التلامس المباشر وغير المباشر."},
+  {type:'tf',q:"Infection can spread even if the portal of entry is blocked.",ans:false,exp:"غلط – لو بوابة الدخول مسدودة، الميكروب ما يقدرش يدخل الجسم."},
+  {type:'tf',q:"Aseptic technique is used to maintain a sterile field during procedures.",ans:true,exp:"صح – هدف التقنية المعقمة هو الحفاظ على البيئة المعقمة أثناء الإجراءات."},
+  {type:'tf',q:"Touching sterile equipment with bare hands keeps it sterile.",ans:false,exp:"غلط – لمس المعدات المعقمة بأيدي عارية يكسر التعقيم."},
+  {type:'tf',q:"A break in aseptic technique increases infection risk.",ans:true,exp:"صح – أي خرق للتقنية المعقمة بيزود خطر العدوى."},
+  {type:'tf',q:"Aseptic technique is only required in operating rooms.",ans:false,exp:"غلط – التقنية المعقمة مطلوبة في أي إجراء طبي مش بس غرف العمليات."},
+  {type:'tf',q:"Sterile fields should always be kept within the healthcare worker's view.",ans:true,exp:"صح – المجال المعقم لازم يكون دايماً في مجال رؤية الممارس الصحي."},
+  {type:'tf',q:"Sterile technique requires the complete absence of all microorganisms.",ans:true,exp:"صح – التعقيم الكامل يعني خلو تام من كل الميكروبات."},
+  {type:'tf',q:"Clean technique is enough for invasive surgical procedures.",ans:false,exp:"غلط – الإجراءات الجراحية تحتاج Sterile technique مش Clean."},
+  {type:'tf',q:"Aseptic technique lies between clean and sterile techniques.",ans:true,exp:"صح – Aseptic هو مرحلة وسط بين Clean و Sterile."},
+  {type:'tf',q:"Using non-sterile gloves is acceptable in sterile procedures.",ans:false,exp:"غلط – الإجراءات المعقمة لازم تستخدم جوانتي معقمة."},
+  {type:'tf',q:"Daily wound care may use clean or aseptic technique depending on the case.",ans:true,exp:"صح – نوع التقنية بيتحدد حسب طبيعة الجرح والحالة."},
+  {type:'tf',q:"Standard precautions assume every patient may carry infectious agents.",ans:true,exp:"صح – الاحتياطات القياسية بتفترض إن أي مريض ممكن يكون ناقل للعدوى."},
+  {type:'tf',q:"Standard precautions are optional when the patient looks healthy.",ans:false,exp:"غلط – الاحتياطات القياسية إلزامية مع كل المرضى بغض النظر عن مظهرهم."},
+  {type:'tf',q:"Blood is considered a high-risk body fluid for infection transmission.",ans:true,exp:"صح – الدم من أعلى سوائل الجسم خطورة في نقل العدوى."},
+  {type:'tf',q:"Standard precautions include safe waste disposal.",ans:true,exp:"صح – التخلص الآمن من النفايات جزء من الاحتياطات القياسية."},
+  {type:'tf',q:"Hand hygiene can replace the need for PPE completely.",ans:false,exp:"غلط – غسيل الإيد مهم لكن مش بديل لمعدات الوقاية الشخصية."},
+  {type:'tf',q:"Hand hygiene should be done even if gloves are worn.",ans:true,exp:"صح – لازم تغسل إيدك حتى لو بتلبس جوانتي."},
+  {type:'tf',q:"Alcohol-based hand rub kills all types of microorganisms including spores.",ans:false,exp:"غلط – المطهر الكحولي فعّال ضد معظم الميكروبات لكن مش ضد الأبواغ (Spores)."},
+  {type:'tf',q:"Hand hygiene should be performed after touching patient surroundings.",ans:true,exp:"صح – محيط المريض ممكن يكون ملوثاً فلازم تغسل إيدك بعده."},
+  {type:'tf',q:"Wearing rings can reduce the effectiveness of hand hygiene.",ans:true,exp:"صح – الخواتم بتخلي تنظيف الإيد أقل فعالية."},
+  {type:'tf',q:"Hand hygiene is not required if no direct patient contact occurs.",ans:false,exp:"غلط – غسيل الإيد مطلوب حتى بعد لمس محيط المريض."},
+  {type:'tf',q:"PPE acts as a barrier between the healthcare worker and infection.",ans:true,exp:"صح – الـ PPE بيعمل حاجز واقي بين العامل الصحي ومصدر العدوى."},
+  {type:'tf',q:"The same pair of gloves can be used for multiple patients.",ans:false,exp:"غلط – لازم تغير الجوانتي بين كل مريض والثاني."},
+  {type:'tf',q:"Masks help reduce transmission of respiratory infections.",ans:true,exp:"صح – الكمامة بتقلل انتشار عدوى الجهاز التنفسي."},
+  {type:'tf',q:"PPE is only used during surgical procedures.",ans:false,exp:"غلط – الـ PPE بيستخدم في أي موقف فيه خطر تعرض."},
+  {type:'tf',q:"Improper removal of PPE can lead to contamination.",ans:true,exp:"صح – طريقة خلع الـ PPE الغلط ممكن تسبب التلوث."},
+  {type:'tf',q:"Each injection should be prepared using a new sterile syringe.",ans:true,exp:"صح – كل حقنة لازم تتحضر بمحقنة جديدة معقمة."},
+  {type:'tf',q:"Reusing needles increases the risk of infection transmission.",ans:true,exp:"صح – إعادة استخدام الإبر بيزود خطر نقل العدوى."},
+  {type:'tf',q:"Needles can be safely bent before disposal.",ans:false,exp:"غلط – ثني الإبر قبل التخلص منها خطر جداً وممنوع."},
+  {type:'tf',q:"Safe injection practices protect both patients and healthcare workers.",ans:true,exp:"صح – ممارسات الحقن الآمن بتحمي المريض والعامل الصحي."},
+  {type:'tf',q:"Medication vials can be shared without precautions.",ans:false,exp:"غلط – تقاسم زجاجات الدواء بدون احتياطات بيزود خطر التلوث."},
+  {type:'tf',q:"Covering the mouth reduces the spread of respiratory droplets.",ans:true,exp:"صح – تغطية الفم بتقلل انتشار الرذاذ التنفسي."},
+  {type:'tf',q:"Hands are the best option for covering coughs.",ans:false,exp:"غلط – الكوع أحسن من الإيد لتغطية السعال."},
+  {type:'tf',q:"Respiratory hygiene is part of standard precautions.",ans:true,exp:"صح – نظافة الجهاز التنفسي جزء من الاحتياطات القياسية."},
+  {type:'tf',q:"Used tissues should be disposed of immediately.",ans:true,exp:"صح – المناديل المستخدمة لازم تتخلص منها فوراً في القمامة."},
+  {type:'tf',q:"Cough etiquette is not necessary in healthcare settings.",ans:false,exp:"غلط – آداب السعال ضرورية جداً في المنشآت الصحية."},
+  {type:'tf',q:"Wearing a mask helps protect others from infection.",ans:true,exp:"صح – الكمامة بتحمي الآخرين من العدوى."},
+  {type:'tf',q:"Standing close while coughing does not affect infection spread.",ans:false,exp:"غلط – القرب أثناء السعال بيزود خطر العدوى."},
+  {type:'tf',q:"Hand hygiene is required after sneezing.",ans:true,exp:"صح – العطس بيلوث الإيد فلازم تغسلها بعده."},
+  {type:'tf',q:"Cough etiquette applies only to patients, not staff.",ans:false,exp:"غلط – آداب السعال بتطبق على المرضى والعاملين على حد سواء."},
+  {type:'tf',q:"Respiratory infections can spread through droplets.",ans:true,exp:"صح – عدوى الجهاز التنفسي بتنتقل بالرذاذ (Droplets)."},
+  {type:'tf',q:"All healthcare workers must follow standard precautions at all times.",ans:true,exp:"صح – الاحتياطات القياسية إلزامية لكل العاملين في كل الأوقات."},
+  {type:'tf',q:"Contact with intact skin carries no risk of infection.",ans:false,exp:"غلط – التلامس حتى مع الجلد السليم ممكن ينقل عدوى."},
+  {type:'tf',q:"Sharps injuries can transmit serious infections.",ans:true,exp:"صح – إصابات الأدوات الحادة ممكن تنقل HIV والتهاب الكبد."},
+  {type:'tf',q:"Recapping needles is recommended to prevent injury.",ans:false,exp:"غلط – Recapping ممنوع لأنه بيزود خطر الإصابة بالإبرة."},
+  {type:'tf',q:"Cleaning the environment reduces infection transmission.",ans:true,exp:"صح – تنظيف البيئة المحيطة بيقلل انتشار العدوى."},
+  {type:'tf',q:"PPE selection depends on the type of exposure risk.",ans:true,exp:"صح – نوع الـ PPE بيتحدد بناءً على طبيعة الخطر المتوقع."},
+  {type:'tf',q:"Standard precautions are only for doctors and nurses.",ans:false,exp:"غلط – الاحتياطات القياسية لكل من يعمل في بيئة الرعاية الصحية."},
+  {type:'tf',q:"Exposure to body fluids always requires protective measures.",ans:true,exp:"صح – أي تعرض لسوائل الجسم يستلزم إجراءات وقاية."},
+  {type:'tf',q:"Proper waste segregation is part of infection control.",ans:true,exp:"صح – الفصل الصحيح للنفايات جزء أساسي من مكافحة العدوى."},
+  {type:'tf',q:"Infection control measures are unnecessary if no infection is visible.",ans:false,exp:"غلط – معظم المسببات مش مرئية. الاحتياطات لازمة دايماً."},
+  {type:'mcq',q:"What is infection control?",opts:["Treatment of diseases","Prevention of disease spread","Diagnosis of illness","Surgery procedures"],ans:1,exp:"مكافحة العدوى هي مجموعة إجراءات للوقاية من انتشار الأمراض."},
+  {type:'mcq',q:"Infection control aims to:",opts:["Increase infections","Reduce transmission of microorganisms","Eliminate all bacteria","Avoid vaccination"],ans:1,exp:"الهدف الأساسي هو تقليل انتقال الميكروبات."},
+  {type:'mcq',q:"Infection control practices are mainly used in:",opts:["Schools only","Hospitals and healthcare settings","Homes only","Offices only"],ans:1,exp:"المستشفيات والمنشآت الصحية هي المكان الرئيسي."},
+  {type:'mcq',q:"Which of the following is part of infection control?",opts:["Hand hygiene","Eating habits","Sleeping patterns","Exercise"],ans:0,exp:"نظافة اليدين هي الركيزة الأساسية في مكافحة العدوى."},
+  {type:'mcq',q:"Infection control protects:",opts:["Patients only","Staff only","Both patients and healthcare workers","Visitors only"],ans:2,exp:"مكافحة العدوى بتحمي المريض والعامل الصحي معاً."},
+  {type:'mcq',q:"The first link in the chain of infection is:",opts:["Mode of transmission","Infectious agent","Portal of entry","Host"],ans:1,exp:"أول حلقة في سلسلة العدوى هي العامل المعدي (Infectious agent)."},
+  {type:'mcq',q:"How many links are in the chain of infection?",opts:["3","4","6","8"],ans:2,exp:"سلسلة العدوى تتكون من 6 حلقات."},
+  {type:'mcq',q:"Which is NOT part of the chain of infection?",opts:["Reservoir","Portal of exit","Nutrition","Susceptible host"],ans:2,exp:"التغذية مش جزء من سلسلة العدوى."},
+  {type:'mcq',q:"Breaking the chain helps to:",opts:["Spread infection","Stop transmission","Increase bacteria","Cause disease"],ans:1,exp:"كسر أي حلقة في السلسلة يوقف انتقال العدوى."},
+  {type:'mcq',q:"Example of reservoir:",opts:["Air","Human body","Gloves","Mask"],ans:1,exp:"جسم الإنسان هو مثال كلاسيكي على الـ Reservoir."},
+  {type:'mcq',q:"Aseptic technique means:",opts:["Clean only","Free from microorganisms","Dirty method","Surgical method only"],ans:1,exp:"Aseptic يعني خالي من الميكروبات المسببة للعدوى."},
+  {type:'mcq',q:"Purpose of aseptic technique:",opts:["Spread infection","Prevent contamination","Increase bacteria","Save time"],ans:1,exp:"هدفها منع التلوث أثناء الإجراءات الطبية."},
+  {type:'mcq',q:"Aseptic technique is used in:",opts:["Cooking","Medical procedures","Sports","Cleaning rooms"],ans:1,exp:"التقنية المعقمة بتستخدم في الإجراءات الطبية."},
+  {type:'mcq',q:"Sterile gloves are used in:",opts:["Non-invasive procedures","Aseptic procedures","Eating","Cleaning floor"],ans:1,exp:"الجوانتي المعقمة بتستخدم في الإجراءات المعقمة."},
+  {type:'mcq',q:"Aseptic technique includes:",opts:["Hand washing","Wearing PPE","Sterile equipment","All of the above"],ans:3,exp:"التقنية المعقمة بتشمل غسيل الإيد والـ PPE والمعدات المعقمة."},
+  {type:'mcq',q:"Clean technique means:",opts:["No microorganisms","Reduce microorganisms","Kill all bacteria","No cleaning"],ans:1,exp:"Clean technique = تقليل الميكروبات مش إزالتها الكاملة."},
+  {type:'mcq',q:"Sterile means:",opts:["Dirty","Some bacteria","No microorganisms","Clean only"],ans:2,exp:"Sterile = خلو تام من أي ميكروب."},
+  {type:'mcq',q:"Aseptic means:",opts:["Prevent contamination","Dirty method","No cleaning","No gloves"],ans:0,exp:"Aseptic = منع التلوث."},
+  {type:'mcq',q:"Sterile technique is used in:",opts:["Surgery","Eating","Walking","Talking"],ans:0,exp:"التعقيم الكامل ضروري في العمليات الجراحية."},
+  {type:'mcq',q:"Clean technique is used in:",opts:["Surgery","Daily care","Lab only","ICU only"],ans:1,exp:"الـ Clean technique كافية للرعاية اليومية."},
+  {type:'mcq',q:"Standard precautions apply to:",opts:["All patients","Infected patients only","Children only","Staff only"],ans:0,exp:"الاحتياطات القياسية تطبق على كل المرضى بدون استثناء."},
+  {type:'mcq',q:"Standard precautions include:",opts:["Hand hygiene","PPE","Safe injection","All of the above"],ans:3,exp:"الاحتياطات القياسية بتشمل غسيل الإيد والـ PPE والحقن الآمن."},
+  {type:'mcq',q:"Standard precautions are used to prevent:",opts:["Infection spread","Sleep problems","Hunger","Stress"],ans:0,exp:"هدفها منع انتشار العدوى."},
+  {type:'mcq',q:"Gloves should be worn when:",opts:["No contact","Contact with blood","Sleeping","Talking"],ans:1,exp:"الجوانتي ضرورية عند التعامل مع الدم وسوائل الجسم."},
+  {type:'mcq',q:"Standard precautions include:",opts:["Mask only","Gloves only","All protective measures","None"],ans:2,exp:"الاحتياطات القياسية بتشمل كل إجراءات الحماية."},
+  {type:'mcq',q:"Most important method to prevent infection:",opts:["Mask","Gloves","Hand hygiene","Shoes"],ans:2,exp:"نظافة اليدين هي الأهم في منع العدوى."},
+  {type:'mcq',q:"Hand hygiene duration:",opts:["5-10 sec","10-15 sec","20-30 sec","1-5 sec"],ans:2,exp:"المدة الصح لغسيل الإيد هي 20-30 ثانية."},
+  {type:'mcq',q:"Use alcohol-based rub when:",opts:["Hands visibly dirty","Hands clean","Before eating only","After sleep"],ans:1,exp:"المطهر الكحولي يستخدم لما الإيد نظيفة مش وسخانة."},
+  {type:'mcq',q:"Wash hands when:",opts:["Before patient contact","After patient contact","After body fluids contact","All"],ans:3,exp:"لازم تغسل إيدك في كل المواقف دي."},
+  {type:'mcq',q:"Hand hygiene prevents:",opts:["Infection transmission","Hunger","Sleep","Pain"],ans:0,exp:"غسيل الإيد بيمنع انتقال العدوى."},
+  {type:'mcq',q:"PPE stands for:",opts:["Patient Protection Equipment","Personal Protective Equipment","Public Protection Equipment","Private Equipment"],ans:1,exp:"PPE = Personal Protective Equipment = معدات الوقاية الشخصية."},
+  {type:'mcq',q:"PPE includes:",opts:["Gloves","Masks","Gowns","All"],ans:3,exp:"الـ PPE بيشمل الجوانتي والكمامة والروب وغيرها."},
+  {type:'mcq',q:"Gloves are used to:",opts:["Protect hands","Decoration","Warmth","Eating"],ans:0,exp:"الجوانتي بتحمي الإيد من التلوث."},
+  {type:'mcq',q:"Mask protects:",opts:["Eyes","Nose and mouth","Hands","Feet"],ans:1,exp:"الكمامة بتحمي الأنف والفم من الرذاذ."},
+  {type:'mcq',q:"PPE should be used:",opts:["Sometimes","Always when needed","Never","Only in surgery"],ans:1,exp:"الـ PPE لازم يتستخدم دايماً وقت الحاجة."},
+  {type:'mcq',q:"Safe injection means:",opts:["Reuse needles","Single-use sterile needle","No gloves","Sharing syringes"],ans:1,exp:"الحقن الآمن يعني استخدام إبرة جديدة معقمة لكل حقنة."},
+  {type:'mcq',q:"Do not reuse:",opts:["Gloves","Needles","Masks","Gowns"],ans:1,exp:"الإبر ممنوع إعادة استخدامها."},
+  {type:'mcq',q:"Dispose needles in:",opts:["Plastic bag","Sharps container","Floor","Pocket"],ans:1,exp:"الإبر لازم تتحط في Sharps container مباشرةً بعد الاستخدام."},
+  {type:'mcq',q:"Unsafe injection leads to:",opts:["Safety","Infection","Health","Cleanliness"],ans:1,exp:"الحقن غير الآمن بيؤدي لانتشار العدوى."},
+  {type:'mcq',q:"Use aseptic technique in:",opts:["Injection","Eating","Sleeping","Walking"],ans:0,exp:"التقنية المعقمة لازمة في إجراء الحقن."},
+  {type:'mcq',q:"Cover mouth when coughing using:",opts:["Hand","Tissue","Clothes","Nothing"],ans:1,exp:"المنديل هو الأفضل لتغطية الفم عند السعال."},
+  {type:'mcq',q:"If no tissue available, use:",opts:["Elbow","Hand","Do nothing","Shout"],ans:0,exp:"لو مفيش منديل، استخدم الكوع مش الإيد."},
+  {type:'mcq',q:"Dispose tissue in:",opts:["Floor","Pocket","Trash","Table"],ans:2,exp:"المنديل المستخدم يتحط في القمامة فوراً."},
+  {type:'mcq',q:"Perform hand hygiene after:",opts:["Coughing","Eating","Sleeping","Talking"],ans:0,exp:"السعال بيلوث الإيد فلازم تغسلها بعده."},
+  {type:'mcq',q:"Wear mask when:",opts:["Sick","Healthy","Sleeping","Eating"],ans:0,exp:"الكمامة ضرورية خصوصاً لو عندك أعراض تنفسية."},
+  {type:'mcq',q:"Cough etiquette prevents:",opts:["Air pollution","Infection spread","Hunger","Noise"],ans:1,exp:"آداب السعال بتمنع انتشار العدوى."},
+  {type:'mcq',q:"During cough etiquette, avoid:",opts:["Covering mouth","Hand hygiene","Coughing openly","Mask use"],ans:2,exp:"السعال في الهواء مباشرةً ممنوع."},
+  {type:'mcq',q:"Maintain distance when coughing:",opts:["1 meter","10 meters","No distance","0 meter"],ans:0,exp:"المسافة الآمنة عند السعال هي متر واحد على الأقل."},
+  {type:'mcq',q:"Respiratory hygiene includes:",opts:["Mask","Tissue","Hand hygiene","All"],ans:3,exp:"نظافة الجهاز التنفسي بتشمل الكمامة والمنديل وغسيل الإيد."},
+  {type:'mcq',q:"Cough etiquette is part of:",opts:["Surgery","Infection control","Exercise","Nutrition"],ans:1,exp:"آداب السعال جزء من منظومة مكافحة العدوى."},
+  {type:'mcq',q:"Standard precautions are 
